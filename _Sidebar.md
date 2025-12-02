@@ -1,4 +1,6 @@
 # Developers
-[SimulacraAttachement](Simulacra)
+[Spellcasting System]
+ [Spell](Spell)
+ [SimulacraAttachement](Simulacra)
 
 # Players
