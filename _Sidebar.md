@@ -1,5 +1,5 @@
 # Developers
-- [Spellcasting System](Spellcasting-System)
+[Spellcasting System](Spellcasting-System)
  - [Spell](Spell)
  - [SimulacraAttachement](Simulacra)
 
