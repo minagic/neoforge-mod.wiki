@@ -18,7 +18,7 @@ A **Simulacrum** is a "background" spell slot tied to a specific **host entity**
 
 ---
 
-## Key Classes
+## Functionality
 
 ### 1. `SimulacraAttachment`
 
@@ -33,7 +33,7 @@ private Map<ResourceLocation, Float> simulacraReadiness = new HashMap<>();
 #### Key Static Methods
 
 ```java
-SimulacraAttachment.addSimulacrum(...)
+SimulacraAttachment.addSimulacrum()
 SimulacraAttachment.removeSimulacrum(...)
 SimulacraAttachment.clearSimulacra(...)
 SimulacraAttachment.setChanneling(...)
