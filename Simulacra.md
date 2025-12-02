@@ -75,7 +75,7 @@ int maxLifetime, originalMaxLifetime;
 
 ---
 
-##Developer Safety Guidelines
+## Developer Safety Guidelines
 
 ### Avoid Unsafe Ownership
 
@@ -125,7 +125,7 @@ SimulacraAttachment.render(GuiGraphics gui)
 
 ---
 
-## TL;DR Mental Model
+## TL;DR
 
 > Spells are executed on **targets**,
 > Initiated by a **caster**,
