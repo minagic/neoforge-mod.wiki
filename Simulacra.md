@@ -18,7 +18,7 @@ A **Simulacrum** is a "background" spell slot tied to a specific **host entity**
 
 ---
 
-##Key Classes
+## Key Classes
 
 ### 1. `SimulacraAttachment`
 
